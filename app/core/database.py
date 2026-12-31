@@ -3,7 +3,7 @@ from app.core.config import settings  # 從 config.py 中導入設定
 
 # 根據 settings.DATABASE_URL 建立 SQLModel 的資料庫引擎
 # engine 就像是資料庫的「入口」，所有查詢都會透過它來執行。
-engine = create_engine(settings.DATABASE_URL)
+engine = create_engine(settings.SQLALCHEMY_DATABASE_URL)
 
 
 def get_session():
