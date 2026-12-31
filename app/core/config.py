@@ -33,8 +33,8 @@ class Settings(BaseSettings):
 
 
 
-    VECTOR_DATABASE_URL: str = "http://localhost:6333"
-    COLLECTION_NAME_SONG: str = "song_features"
+    VECTOR_DATABASE_URL: str
+    QDRANT_API_KEY: str
     COLLECTION_NAME_USER_HISTORY: str = "user_song_vectors"
 
 
